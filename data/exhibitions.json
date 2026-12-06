@@ -63,13 +63,6 @@
     "url": "https://jeudepaume.org/evenement/stan-douglas/"
   },
   {
-    "title": "Gustave Le Gray",
-    "venue": "Musée d'Orsay",
-    "start": "2026-11-10",
-    "end": "2027-02-07",
-    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/gustave-le-gray-peintre-photographe"
-  },
-  {
     "title": "«Je passe ma vie à peindre»",
     "venue": "Musée d'Orsay",
     "start": "2026-09-30",
@@ -77,17 +70,38 @@
     "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/je-passe-ma-vie-peindre"
   },
   {
-    "title": "Vertige",
+    "title": "Jenny Holzer",
+    "venue": "Musée d'Orsay",
+    "start": "2026-10-20",
+    "end": "2027-02-21",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/jenny-holzer-jai-vu"
+  },
+  {
+    "title": "Une statue pour la liberté",
+    "venue": "Musée d'Orsay",
+    "start": "2026-09-15",
+    "end": "2027-01-31",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/une-statue-pour-la-liberte-experience-immersive-en-realite-virtuelle"
+  },
+  {
+    "title": "Mary Cassatt",
     "venue": "Musée d'Orsay",
     "start": "2026-10-06",
-    "end": "2027-01-17",
-    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/vertige-richard-peduzzi-orsay"
+    "end": "2027-01-31",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/mary-cassatt-lindependante"
+  },
+  {
+    "title": "Échos de l’Invisible",
+    "venue": "Musée d'Orsay",
+    "start": "2026-10-13",
+    "end": "2027-01-03",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/echos-de-linvisible"
   },
   {
     "title": "Marie et Félix Bracquemond, dessins d'arts décoratifs",
     "venue": "Musée d'Orsay",
     "start": "2026-09-22",
-    "end": "2026-12-06",
+    "end": "2027-01-03",
     "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/marie-et-felix-bracquemond-dessins-darts-decoratifs"
   },
   {
@@ -117,13 +131,6 @@
     "start": "2026-02-18",
     "end": "2026-12-20",
     "url": "https://parismusees.paris.fr/fr/exposition/robert-capa-photographe-de-guerre"
-  },
-  {
-    "title": "Hugo et l’architecture",
-    "venue": "Maison de Victor Hugo",
-    "start": "2026-06-11",
-    "end": "2026-12-13",
-    "url": "https://parismusees.paris.fr/fr/exposition/hugo-et-l-architecture"
   },
   {
     "title": "Eva Gonzalès (1847-1883)",
