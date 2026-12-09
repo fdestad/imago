@@ -35,13 +35,6 @@
     "url": "https://www.louvre.fr/agenda/expositions/l-eau-primordiale-0"
   },
   {
-    "title": "Affinités",
-    "venue": "Musée du Louvre",
-    "start": "2026-06-24",
-    "end": "2026-12-06",
-    "url": "https://www.louvre.fr/agenda/expositions/affinites-0"
-  },
-  {
     "title": "La donation Michel Lacoste au musée du Louvre",
     "venue": "Musée du Louvre",
     "start": "2026-06-26",
@@ -63,6 +56,27 @@
     "url": "https://jeudepaume.org/evenement/stan-douglas/"
   },
   {
+    "title": "Les arts décoratifs (1850-1890) · Galerie Nicole Dassault",
+    "venue": "Musée d'Orsay",
+    "start": "2026-12-05",
+    "end": "2030-12-31",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/les-arts-decoratifs-1850-1890-galerie-nicole-dassault"
+  },
+  {
+    "title": "Gustave Le Gray",
+    "venue": "Musée d'Orsay",
+    "start": "2026-11-10",
+    "end": "2027-02-07",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/gustave-le-gray-peintre-photographe"
+  },
+  {
+    "title": "«Je passe ma vie à peindre»",
+    "venue": "Musée d'Orsay",
+    "start": "2026-09-30",
+    "end": "2027-01-24",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/je-passe-ma-vie-peindre"
+  },
+  {
     "title": "Vertige",
     "venue": "Musée d'Orsay",
     "start": "2026-10-06",
@@ -70,11 +84,53 @@
     "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/vertige-richard-peduzzi-orsay"
   },
   {
-    "title": "Mary Cassatt",
+    "title": "Jenny Holzer",
     "venue": "Musée d'Orsay",
-    "start": "2026-10-06",
+    "start": "2026-10-20",
+    "end": "2027-02-21",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/jenny-holzer-jai-vu"
+  },
+  {
+    "title": "Une statue pour la liberté",
+    "venue": "Musée d'Orsay",
+    "start": "2026-09-15",
     "end": "2027-01-31",
-    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/mary-cassatt-lindependante"
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/une-statue-pour-la-liberte-experience-immersive-en-realite-virtuelle"
+  },
+  {
+    "title": "Échos de l’Invisible",
+    "venue": "Musée d'Orsay",
+    "start": "2026-10-13",
+    "end": "2027-01-03",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/echos-de-linvisible"
+  },
+  {
+    "title": "Marie et Félix Bracquemond, dessins d'arts décoratifs",
+    "venue": "Musée d'Orsay",
+    "start": "2026-09-22",
+    "end": "2027-01-03",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/marie-et-felix-bracquemond-dessins-darts-decoratifs"
+  },
+  {
+    "title": "Maurice Denis",
+    "venue": "Musée d'Orsay",
+    "start": "2026-10-08",
+    "end": "2027-01-10",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/maurice-denis-illustrer-la-mystique-chretienne"
+  },
+  {
+    "title": "Histoires de familles",
+    "venue": "Musée d'Orsay",
+    "start": "2027-03-16",
+    "end": "2027-07-18",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/histoires-de-familles"
+  },
+  {
+    "title": "Vuillard",
+    "venue": "Musée d'Orsay",
+    "start": "2027-03-23",
+    "end": "2027-07-25",
+    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/vuillard-theatres-intimes"
   },
   {
     "title": "Robert Capa, photographe de guerre",
